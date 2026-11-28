@@ -8,8 +8,6 @@ title: Pannawat Ningcharoen
 
 International Computer Security Day · 30 พฤศจิกายน 2026
 
-ผู้จัดทำ: [Pannawat Ningcharoen](https://github.com/pannawat1233)
-
 ## Keyword ที่เลือก
 
 - **ภาษาอังกฤษ:** Hash function
@@ -104,6 +102,3 @@ NIST CSRC Glossary มีนิยามหลายรายการ ข้อ
 - [NIST CSRC Glossary: Hash function](https://csrc.nist.gov/glossary/term/hash_function)
 - [Ubuntu: How to verify your Ubuntu download](https://ubuntu.com/tutorials/how-to-verify-ubuntu)
 - [NIST SP 800-63B-4: Digital Identity Guidelines — Authentication and Authenticator Management](https://pages.nist.gov/800-63-4/sp800-63b.html)
-
-เข้าถึงแหล่งข้อมูลเมื่อวันที่ 28 พฤศจิกายน 2026
-
