@@ -1,5 +1,6 @@
 ---
 title: Pannawat Ningcharoen
+permalink: /
 ---
 
 # [Pannawat Ningcharoen](https://pannawat1233.github.io/)
